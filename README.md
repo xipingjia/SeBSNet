@@ -1,7 +1,9 @@
 # SeBSNet
 The source code and dataset of SeBSNet.
 
+---
 ## ROP350 Dataset
+---
 
 ### Dataset Description
 
@@ -23,6 +25,14 @@ For further details regarding the dataset and its use, please refer to the relat
 
 X. Jia, J. Qiu, D. Nie, T. Liu. ROP lesion segmentation via sequence coding and block balancing. Medical Image Analysis, 2025, 103723.
 
+---
+
+### Download
+
+To download the dataset, please visit the following link:  
+👉 [**Download ROP350**](https://drive.google.com/file/d/1bEp4DftCIvikhfk6ivvIzQv1oYtiVl3h/view?usp=sharing)
+
+---
 
 ### Terms of Use
 
@@ -40,5 +50,6 @@ Liability Disclaimer – The dataset is provided “as is,” without warranty o
 
 By downloading or using the ROP350 dataset, you acknowledge that you have read, understood, and agreed to these terms.
 
+---
 ## Contact
 For questions or further information, please contact: jiaxp@gpnu.edu.cn
