@@ -1,11 +1,8 @@
-# SeBSNet
-The dataset of SeBSNet .
+# ROP350 Dataset (SeBSNet Dataset)
 
 ---
 
-## ROP350 Dataset (SeBSNet Dataset)
-
-### Overview
+## Overview
 
 The **ROP350 dataset** is the official dataset used in the study  
 **“ROP lesion segmentation via sequence coding and block balancing”**,  
@@ -15,7 +12,7 @@ This dataset was developed for training and evaluating the **SeBSNet** model —
 
 ---
 
-### Dataset Description
+## Dataset Description
 
 This dataset is released for **academic research use only**.
 
@@ -52,7 +49,7 @@ The dataset and any derivatives thereof may be used only for **non-commercial re
 
 ---
 
-### Related Publication
+## Related Publication
 
 If you use this dataset or the SeBSNet model in your research, please cite the following paper:
 
@@ -71,17 +68,18 @@ If you use this dataset or the SeBSNet model in your research, please cite the f
   pages   = {103723},
   doi     = {10.1016/j.media.2025.103723}
 }
+```
 
 ---
 
-### Download
+## Download
 
 To download the dataset, please visit the following link:  
 👉 [**Download ROP350**](https://drive.google.com/file/d/1bEp4DftCIvikhfk6ivvIzQv1oYtiVl3h/view?usp=sharing)
 
 ---
 
-### Terms of Use
+## Terms of Use
 
 The ROP350 dataset is made available for non-commercial research and academic use only. By accessing or using this dataset, you agree to the following terms:
 
@@ -98,5 +96,6 @@ Liability Disclaimer – The dataset is provided “as is,” without warranty o
 By downloading or using the ROP350 dataset, you acknowledge that you have read, understood, and agreed to these terms.
 
 ---
-## Contact
+
+# Contact
 For questions or further information, please contact: jiaxp@gpnu.edu.cn
